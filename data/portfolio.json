@@ -1,8 +1,8 @@
 [
   {
     "id": "checker-and-rollys",
-    "name": "Checker and Rolly's",
-    "domain": "checkerandrollys.com",
+    "name": "Checker and Rally's",
+    "domain": "checkersandrallys.com",
     "category": "Restaurant",
     "isLive": true,
     "isFeatured": true,
@@ -12,8 +12,8 @@
   },
   {
     "id": "home-electric-city",
-    "name": "Home Electric City - Bar & Grill",
-    "domain": "electricitybldg.tripod.com",
+    "name": "Horns Electric City - Bar & Grill",
+    "domain": "electriccitybandg.tripod.com",
     "category": "Bar & Grill",
     "isLive": true,
     "isFeatured": true,
@@ -35,7 +35,7 @@
   {
     "id": "stop-and-shop",
     "name": "Stop & Shop",
-    "domain": "stopandshopny.com",
+    "domain": "stores.stopandshop.com",
     "category": "Grocery Store",
     "isLive": true,
     "isFeatured": false,
@@ -46,7 +46,7 @@
   {
     "id": "fairfield",
     "name": "Fairfield",
-    "domain": "fairfield.com",
+    "domain": "marriott.com",
     "category": "Hotel",
     "isLive": true,
     "isFeatured": false,
@@ -57,7 +57,7 @@
   {
     "id": "dredge-no-7-inn",
     "name": "Dredge No. 7 Inn",
-    "domain": "dredgeno7.com",
+    "domain": "dredge7inn.com",
     "category": "Inn / Hospitality",
     "isLive": true,
     "isFeatured": false,
@@ -67,8 +67,8 @@
   },
   {
     "id": "nossagio-suites",
-    "name": "Nossagio Suites",
-    "domain": "nossagio.com",
+    "name": "Noxapaga Suites",
+    "domain": "noxapaga.com",
     "category": "Hospitality",
     "isLive": true,
     "isFeatured": false,
@@ -79,7 +79,7 @@
   {
     "id": "montgomerys-artisan-butchers",
     "name": "Montgomery's Artisan Butchers",
-    "domain": "artisanbutchers.co.uk",
+    "domain": "montgomerysbutchers.co.uk",
     "category": "Butcher Shop",
     "isLive": true,
     "isFeatured": false,
@@ -102,7 +102,7 @@
     "id": "teals-somerset",
     "name": "Teals - Somerset",
     "domain": "teals.co.uk",
-    "category": "Tourism / Retail",
+    "category": "Retail",
     "isLive": true,
     "isFeatured": false,
     "description": "Tourism and retail destination with attractions, dining, and shopping.",
@@ -111,9 +111,9 @@
   },
   {
     "id": "the-shop-vassilakis-island",
-    "name": "The Shop Vassilakis Island",
-    "domain": "theshop-va.charara.moreneta.com",
-    "category": "Restaurant",
+    "name": "The shop Vassivière Island",
+    "domain": "tourisme-creuse.com",
+    "category": "Tourism / Retail",
     "isLive": true,
     "isFeatured": false,
     "description": "Island restaurant with authentic Mediterranean cuisine and online reservations.",
@@ -123,7 +123,7 @@
   {
     "id": "le-charron",
     "name": "Le Charron",
-    "domain": "le-charron-la-moreneta.com",
+    "domain": "le-charron.e-monsite.com",
     "category": "Restaurant",
     "isLive": true,
     "isFeatured": false,
@@ -134,7 +134,7 @@
   {
     "id": "figgy-studio-and-shop",
     "name": "Figgy Studio & Shop",
-    "domain": "figgystudiolight.com",
+    "domain": "figgypuddingart.com",
     "category": "Art & Shop",
     "isLive": true,
     "isFeatured": false,
@@ -144,8 +144,8 @@
   },
   {
     "id": "hempire-state",
-    "name": "Hempire State Smoke Shop",
-    "domain": "hempirestatesmokeshop.com",
+    "name": "Hemipre State Smoke Shop",
+    "domain": "hemiprestatesmokeshop.com",
     "category": "Smoke Shop",
     "isLive": true,
     "isFeatured": false,
