@@ -1,0 +1,29 @@
+{
+  "logo": "SJ",
+  "companyName": "Success-JS",
+  "tagline": "E-COMMERCE DEVELOPMENT TEAM",
+  "description": "We build powerful E-commerce websites that help your business grow and succeed online.",
+  "email": "hello@success-js.com",
+  "phone": "+1 (555) 123-4567",
+  "location": "Global (We work remotely)",
+  "telegram": "https://t.me/successjs",
+  "discord": "https://discord.gg/successjs",
+  "social": {
+    "facebook": "https://facebook.com/successjs",
+    "linkedin": "https://linkedin.com/company/successjs",
+    "instagram": "https://instagram.com/successjs",
+    "youtube": "https://youtube.com/@successjs",
+    "twitter": "https://twitter.com/successjs",
+    "tiktok": "https://tiktok.com/@successjs"
+  },
+  "stats": {
+    "projectsDelivered": "100+",
+    "happyClients": "50+",
+    "countriesServed": "20+",
+    "clientSatisfaction": "5★",
+    "yearsExperience": "5+",
+    "ecommerceExperts": "20+",
+    "industriesServed": "20+",
+    "satisfactionRate": "100%"
+  }
+}

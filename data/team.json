@@ -1,0 +1,51 @@
+[
+  {
+    "id": "emma",
+    "name": "Emma",
+    "role": "Project Manager",
+    "bio": "Experienced project manager ensuring every project is delivered on time and exceeds expectations.",
+    "active": true
+  },
+  {
+    "id": "john",
+    "name": "John",
+    "role": "E-commerce Developer",
+    "bio": "Full-stack developer specializing in Shopify and custom e-commerce solutions.",
+    "active": true
+  },
+  {
+    "id": "brena",
+    "name": "Brena",
+    "role": "UX/UI Designer",
+    "bio": "Creative designer crafting beautiful, conversion-focused user experiences.",
+    "active": true
+  },
+  {
+    "id": "alex",
+    "name": "Alex",
+    "role": "Frontend Developer",
+    "bio": "Expert in modern frontend technologies, building fast and responsive interfaces.",
+    "active": true
+  },
+  {
+    "id": "maria",
+    "name": "Maria",
+    "role": "QA Engineer",
+    "bio": "Quality assurance specialist ensuring every pixel and interaction is perfect.",
+    "active": true
+  },
+  {
+    "id": "david",
+    "name": "David",
+    "role": "Backend Developer",
+    "bio": "Backend engineer building robust, scalable server-side solutions.",
+    "active": true
+  },
+  {
+    "id": "sarah",
+    "name": "Sarah",
+    "role": "Support Specialist",
+    "bio": "Dedicated support specialist providing post-launch assistance and maintenance.",
+    "active": true
+  }
+]

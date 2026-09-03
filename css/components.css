@@ -1,0 +1,512 @@
+/* ============================================================
+   SUCCESS-JS — Reusable Components
+   ============================================================ */
+
+/* ── Buttons ── */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  padding: 14px 28px;
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-semibold);
+  border-radius: var(--radius-full);
+  transition: all var(--transition-base);
+  white-space: nowrap;
+  cursor: pointer;
+  border: 2px solid transparent;
+  text-decoration: none;
+  line-height: 1;
+}
+
+.btn svg,
+.btn .btn-arrow {
+  width: 16px;
+  height: 16px;
+  transition: transform var(--transition-base);
+}
+
+.btn:hover svg,
+.btn:hover .btn-arrow {
+  transform: translateX(4px);
+}
+
+.btn-primary {
+  background: var(--color-blue);
+  color: var(--color-white);
+  border-color: var(--color-blue);
+}
+
+.btn-primary:hover {
+  background: var(--color-blue-dark);
+  border-color: var(--color-blue-dark);
+  box-shadow: var(--shadow-blue);
+  transform: translateY(-2px);
+}
+
+.btn-secondary {
+  background: var(--color-white);
+  color: var(--color-gray-900);
+  border-color: var(--color-gray-200);
+}
+
+.btn-secondary:hover {
+  border-color: var(--color-blue);
+  color: var(--color-blue);
+  transform: translateY(-2px);
+}
+
+.btn-green {
+  background: var(--color-green);
+  color: var(--color-white);
+  border-color: var(--color-green);
+}
+
+.btn-green:hover {
+  background: var(--color-green-dark);
+  border-color: var(--color-green-dark);
+  transform: translateY(-2px);
+}
+
+.btn-outline-white {
+  background: transparent;
+  color: var(--color-white);
+  border-color: rgba(255,255,255,0.4);
+}
+
+.btn-outline-white:hover {
+  background: var(--color-white);
+  color: var(--color-blue);
+  border-color: var(--color-white);
+}
+
+.btn-sm {
+  padding: 10px 20px;
+  font-size: var(--font-size-xs);
+}
+
+.btn-lg {
+  padding: 18px 36px;
+  font-size: var(--font-size-base);
+}
+
+/* ── Cards ── */
+.card {
+  background: var(--color-white);
+  border-radius: var(--radius-md);
+  padding: var(--space-8);
+  box-shadow: var(--shadow-card);
+  transition: all var(--transition-base);
+  border: 1px solid var(--color-gray-100);
+}
+
+.card:hover {
+  transform: translateY(-6px);
+  box-shadow: var(--shadow-lg);
+}
+
+.card--flat {
+  box-shadow: none;
+  border: 1px solid var(--color-gray-200);
+}
+
+.card--flat:hover {
+  border-color: var(--color-blue);
+  box-shadow: var(--shadow-md);
+}
+
+/* ── Icon Circle ── */
+.icon-circle {
+  width: 64px;
+  height: 64px;
+  border-radius: var(--radius-full);
+  background: var(--color-blue-subtle);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: var(--space-4);
+  transition: all var(--transition-base);
+}
+
+.icon-circle svg {
+  width: 28px;
+  height: 28px;
+  color: var(--color-blue);
+}
+
+.card:hover .icon-circle {
+  background: var(--color-blue);
+}
+
+.card:hover .icon-circle svg {
+  color: var(--color-white);
+}
+
+.icon-circle--sm {
+  width: 48px;
+  height: 48px;
+}
+
+.icon-circle--sm svg {
+  width: 22px;
+  height: 22px;
+}
+
+.icon-circle--green {
+  background: rgba(46, 204, 64, 0.12);
+}
+
+.icon-circle--green svg {
+  color: var(--color-green);
+}
+
+/* ── Trust Chips ── */
+.trust-chips {
+  display: flex;
+  align-items: center;
+  gap: var(--space-6);
+  flex-wrap: wrap;
+}
+
+.trust-chip {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-medium);
+  color: var(--color-gray-700);
+}
+
+.trust-chip svg {
+  width: 20px;
+  height: 20px;
+  color: var(--color-green);
+}
+
+.trust-chip--white {
+  color: var(--color-white);
+}
+
+.trust-chip--white svg {
+  color: var(--color-green-light);
+}
+
+/* ── Stat Cards ── */
+.stat-card {
+  text-align: center;
+  padding: var(--space-6);
+}
+
+.stat-number {
+  font-size: var(--font-size-4xl);
+  font-weight: var(--font-weight-black);
+  color: var(--color-blue);
+  line-height: 1;
+  margin-bottom: var(--space-2);
+}
+
+.stat-number--white {
+  color: var(--color-white);
+}
+
+.stat-number--green {
+  color: var(--color-green);
+}
+
+.stat-label {
+  font-size: var(--font-size-sm);
+  color: var(--color-gray-500);
+  font-weight: var(--font-weight-medium);
+}
+
+.stat-label--white {
+  color: rgba(255,255,255,0.8);
+}
+
+/* ── Badge ── */
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-1);
+  padding: 4px 12px;
+  border-radius: var(--radius-full);
+  font-size: var(--font-size-xs);
+  font-weight: var(--font-weight-semibold);
+}
+
+.badge--live {
+  background: var(--color-green);
+  color: var(--color-white);
+}
+
+.badge--live::before {
+  content: '';
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--color-white);
+  animation: pulse-dot 2s infinite;
+}
+
+@keyframes pulse-dot {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.4; }
+}
+
+/* ── Process Steps ── */
+.process-step {
+  text-align: center;
+  position: relative;
+}
+
+.process-number {
+  width: 56px;
+  height: 56px;
+  border-radius: var(--radius-full);
+  background: var(--color-blue);
+  color: var(--color-white);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: var(--font-size-lg);
+  font-weight: var(--font-weight-bold);
+  margin: 0 auto var(--space-4);
+  position: relative;
+  z-index: 2;
+}
+
+.process-line {
+  position: absolute;
+  top: 28px;
+  left: calc(50% + 28px);
+  right: calc(-50% + 28px);
+  height: 3px;
+  background: var(--color-blue-subtle);
+  z-index: 1;
+}
+
+.process-step:last-child .process-line {
+  display: none;
+}
+
+/* ── CTA Banner ── */
+.cta-banner {
+  background: linear-gradient(135deg, var(--color-navy) 0%, var(--color-blue-dark) 100%);
+  border-radius: var(--radius-lg);
+  padding: var(--space-12) var(--space-10);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-8);
+  color: var(--color-white);
+}
+
+.cta-banner__title {
+  font-size: var(--font-size-2xl);
+  font-weight: var(--font-weight-bold);
+  color: var(--color-white);
+  margin-bottom: var(--space-2);
+}
+
+.cta-banner__text {
+  color: rgba(255,255,255,0.7);
+  font-size: var(--font-size-sm);
+}
+
+.cta-banner__checks {
+  display: flex;
+  gap: var(--space-6);
+  margin-top: var(--space-3);
+}
+
+.cta-banner__check {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  font-size: var(--font-size-sm);
+  color: rgba(255,255,255,0.8);
+}
+
+.cta-banner__check svg {
+  color: var(--color-green);
+  width: 16px;
+  height: 16px;
+}
+
+@media (max-width: 768px) {
+  .cta-banner {
+    flex-direction: column;
+    text-align: center;
+    padding: var(--space-8) var(--space-6);
+  }
+  .cta-banner__checks {
+    justify-content: center;
+  }
+  .trust-chips {
+    justify-content: center;
+  }
+}
+
+/* ── Technology Logos ── */
+.tech-logos {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-8);
+  flex-wrap: wrap;
+  padding: var(--space-6) 0;
+}
+
+.tech-logo {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-medium);
+  color: var(--color-gray-600);
+  transition: color var(--transition-base);
+}
+
+.tech-logo:hover {
+  color: var(--color-blue);
+}
+
+.tech-logo svg {
+  width: 24px;
+  height: 24px;
+}
+
+/* ── FAQ Accordion ── */
+.accordion-item {
+  border: 1px solid var(--color-gray-200);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  margin-bottom: var(--space-3);
+  transition: all var(--transition-base);
+}
+
+.accordion-item:hover {
+  border-color: var(--color-blue);
+}
+
+.accordion-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: var(--space-5) var(--space-6);
+  width: 100%;
+  font-weight: var(--font-weight-semibold);
+  font-size: var(--font-size-base);
+  color: var(--color-gray-900);
+  cursor: pointer;
+  background: var(--color-white);
+  transition: all var(--transition-base);
+}
+
+.accordion-header:hover {
+  background: var(--color-gray-50);
+}
+
+.accordion-icon {
+  width: 20px;
+  height: 20px;
+  transition: transform var(--transition-base);
+  color: var(--color-blue);
+}
+
+.accordion-item.active .accordion-icon {
+  transform: rotate(180deg);
+}
+
+.accordion-content {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height var(--transition-slow);
+}
+
+.accordion-content__inner {
+  padding: 0 var(--space-6) var(--space-6);
+  color: var(--color-gray-500);
+  line-height: var(--line-height-relaxed);
+}
+
+.accordion-item.active .accordion-content {
+  max-height: 300px;
+}
+
+/* ── Testimonial Card ── */
+.testimonial-card {
+  background: var(--color-white);
+  border-radius: var(--radius-md);
+  padding: var(--space-8);
+  border: 1px solid var(--color-gray-100);
+  position: relative;
+}
+
+.testimonial-card__quote {
+  font-size: var(--font-size-base);
+  color: var(--color-gray-600);
+  line-height: var(--line-height-relaxed);
+  margin-bottom: var(--space-6);
+  font-style: italic;
+}
+
+.testimonial-card__quote::before {
+  content: '"';
+  font-size: var(--font-size-4xl);
+  color: var(--color-blue);
+  font-weight: var(--font-weight-bold);
+  line-height: 1;
+  display: block;
+  margin-bottom: var(--space-2);
+  font-style: normal;
+}
+
+.testimonial-card__author {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+}
+
+.testimonial-card__avatar {
+  width: 48px;
+  height: 48px;
+  border-radius: var(--radius-full);
+  object-fit: cover;
+}
+
+.testimonial-card__name {
+  font-weight: var(--font-weight-semibold);
+  color: var(--color-gray-900);
+  font-size: var(--font-size-sm);
+}
+
+.testimonial-card__role {
+  font-size: var(--font-size-xs);
+  color: var(--color-gray-400);
+}
+
+/* ── Dots Navigation ── */
+.dots-nav {
+  display: flex;
+  justify-content: center;
+  gap: var(--space-2);
+  margin-top: var(--space-6);
+}
+
+.dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: var(--color-gray-300);
+  cursor: pointer;
+  transition: all var(--transition-base);
+  border: none;
+  padding: 0;
+}
+
+.dot.active {
+  background: var(--color-blue);
+  width: 28px;
+  border-radius: var(--radius-full);
+}

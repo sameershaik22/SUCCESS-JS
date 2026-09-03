@@ -1,0 +1,156 @@
+[
+  {
+    "id": "checker-and-rollys",
+    "name": "Checker and Rolly's",
+    "domain": "checkerandrollys.com",
+    "category": "Restaurant",
+    "isLive": true,
+    "isFeatured": true,
+    "description": "A vibrant restaurant website with online ordering and reservation system.",
+    "technologies": ["Shopify", "Liquid", "CSS3"],
+    "tags": ["restaurant", "food", "ordering"]
+  },
+  {
+    "id": "home-electric-city",
+    "name": "Home Electric City - Bar & Grill",
+    "domain": "electricitybldg.tripod.com",
+    "category": "Bar & Grill",
+    "isLive": true,
+    "isFeatured": true,
+    "description": "Full-service restaurant and bar with live entertainment listings.",
+    "technologies": ["HTML5", "CSS3", "JavaScript"],
+    "tags": ["restaurant", "bar", "entertainment"]
+  },
+  {
+    "id": "substation",
+    "name": "Substation",
+    "domain": "thesubstation.space",
+    "category": "Event Venue",
+    "isLive": true,
+    "isFeatured": true,
+    "description": "Creative event venue with booking system and event calendar.",
+    "technologies": ["Shopify", "Liquid", "JavaScript"],
+    "tags": ["events", "venue", "entertainment"]
+  },
+  {
+    "id": "stop-and-shop",
+    "name": "Stop & Shop",
+    "domain": "stopandshopny.com",
+    "category": "Grocery Store",
+    "isLive": true,
+    "isFeatured": false,
+    "description": "Local grocery store with product catalog and delivery information.",
+    "technologies": ["Shopify", "Liquid", "CSS3"],
+    "tags": ["grocery", "retail", "food"]
+  },
+  {
+    "id": "fairfield",
+    "name": "Fairfield",
+    "domain": "fairfield.com",
+    "category": "Hotel",
+    "isLive": true,
+    "isFeatured": false,
+    "description": "Premium hotel website with booking integration and amenities showcase.",
+    "technologies": ["HTML5", "CSS3", "JavaScript"],
+    "tags": ["hotel", "hospitality", "travel"]
+  },
+  {
+    "id": "dredge-no-7-inn",
+    "name": "Dredge No. 7 Inn",
+    "domain": "dredgeno7.com",
+    "category": "Inn / Hospitality",
+    "isLive": true,
+    "isFeatured": false,
+    "description": "Charming inn with room showcase, booking system, and local attractions guide.",
+    "technologies": ["Shopify", "Liquid", "CSS3"],
+    "tags": ["inn", "hospitality", "travel"]
+  },
+  {
+    "id": "nossagio-suites",
+    "name": "Nossagio Suites",
+    "domain": "nossagio.com",
+    "category": "Hospitality",
+    "isLive": true,
+    "isFeatured": false,
+    "description": "Luxury suites with virtual tours and direct booking system.",
+    "technologies": ["Shopify", "Liquid", "JavaScript"],
+    "tags": ["suites", "hospitality", "luxury"]
+  },
+  {
+    "id": "montgomerys-artisan-butchers",
+    "name": "Montgomery's Artisan Butchers",
+    "domain": "artisanbutchers.co.uk",
+    "category": "Butcher Shop",
+    "isLive": true,
+    "isFeatured": false,
+    "description": "Artisan butcher shop with product catalog and online ordering.",
+    "technologies": ["Shopify", "Liquid", "CSS3"],
+    "tags": ["butcher", "food", "retail"]
+  },
+  {
+    "id": "chocolate-trading-co",
+    "name": "Chocolate Trading Co",
+    "domain": "chocolatetradingco.com",
+    "category": "Food & Beverage",
+    "isLive": true,
+    "isFeatured": false,
+    "description": "Premium chocolate e-commerce store with gift collections and subscriptions.",
+    "technologies": ["Shopify", "Liquid", "JavaScript"],
+    "tags": ["chocolate", "food", "ecommerce"]
+  },
+  {
+    "id": "teals-somerset",
+    "name": "Teals - Somerset",
+    "domain": "teals.co.uk",
+    "category": "Tourism / Retail",
+    "isLive": true,
+    "isFeatured": false,
+    "description": "Tourism and retail destination with attractions, dining, and shopping.",
+    "technologies": ["Shopify", "Liquid", "CSS3"],
+    "tags": ["tourism", "retail", "destination"]
+  },
+  {
+    "id": "the-shop-vassilakis-island",
+    "name": "The Shop Vassilakis Island",
+    "domain": "theshop-va.charara.moreneta.com",
+    "category": "Restaurant",
+    "isLive": true,
+    "isFeatured": false,
+    "description": "Island restaurant with authentic Mediterranean cuisine and online reservations.",
+    "technologies": ["HTML5", "CSS3", "JavaScript"],
+    "tags": ["restaurant", "island", "food"]
+  },
+  {
+    "id": "le-charron",
+    "name": "Le Charron",
+    "domain": "le-charron-la-moreneta.com",
+    "category": "Restaurant",
+    "isLive": true,
+    "isFeatured": false,
+    "description": "French restaurant with elegant menu presentation and booking system.",
+    "technologies": ["Shopify", "Liquid", "CSS3"],
+    "tags": ["restaurant", "french", "fine-dining"]
+  },
+  {
+    "id": "figgy-studio-and-shop",
+    "name": "Figgy Studio & Shop",
+    "domain": "figgystudiolight.com",
+    "category": "Art & Shop",
+    "isLive": true,
+    "isFeatured": false,
+    "description": "Artisan studio and shop with handcrafted products and workshop bookings.",
+    "technologies": ["Shopify", "Liquid", "JavaScript"],
+    "tags": ["art", "studio", "handcrafted"]
+  },
+  {
+    "id": "hempire-state",
+    "name": "Hempire State Smoke Shop",
+    "domain": "hempirestatesmokeshop.com",
+    "category": "Smoke Shop",
+    "isLive": true,
+    "isFeatured": false,
+    "description": "Smoke shop with product catalog and age verification system.",
+    "technologies": ["Shopify", "Liquid", "CSS3"],
+    "tags": ["smoke-shop", "retail"]
+  }
+]

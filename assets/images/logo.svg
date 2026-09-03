@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 120" width="100%" height="100%">
+  <defs>
+    <linearGradient id="navy-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0a192f"/>
+      <stop offset="100%" stop-color="#112240"/>
+    </linearGradient>
+    <linearGradient id="green-grad" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#28a745"/>
+      <stop offset="100%" stop-color="#2ecc40"/>
+    </linearGradient>
+  </defs>
+
+  <!-- SJ Logo Mark -->
+  <g transform="translate(10, 10)">
+    <!-- S (Navy) -->
+    <path d="M 45 15 C 65 15, 75 25, 70 40 L 40 40 C 30 40, 25 45, 25 52 C 25 60, 32 65, 48 65 L 75 65 L 68 85 L 35 85 C 15 85, 5 72, 5 53 C 5 35, 18 15, 45 15 Z" fill="url(#navy-grad)" />
+    <!-- J / Upward Arrow (Green) -->
+    <path d="M 50 85 L 62 50 L 78 50 L 68 80 L 82 40 L 72 40 L 85 10 L 105 32 L 95 32 L 80 85 Z" fill="url(#green-grad)" />
+  </g>
+
+  <!-- Logo Text -->
+  <g transform="translate(125, 55)">
+    <text font-family="'Inter', system-ui, -apple-system, sans-serif" font-weight="900" font-size="42" letter-spacing="-1">
+      <tspan fill="#0a192f">Success-</tspan><tspan fill="#2ecc40">JS</tspan>
+    </text>
+  </g>
+
+  <!-- Tagline -->
+  <g transform="translate(127, 82)">
+    <text font-family="'Inter', system-ui, -apple-system, sans-serif" font-weight="700" font-size="11" letter-spacing="3" fill="#0a192f" opacity="0.85">
+      SHOPIFY DEVELOPMENT TEAM
+    </text>
+  </g>
+</svg>

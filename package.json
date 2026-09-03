@@ -1,0 +1,17 @@
+{
+  "name": "success-js",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "keywords": [],
+  "author": "Success-JS",
+  "license": "ISC",
+  "description": "Success-JS — E-commerce website development business site",
+  "devDependencies": {
+    "vite": "^8.2.2"
+  }
+}

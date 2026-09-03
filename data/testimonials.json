@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1,
+    "quote": "Success-JS delivered an amazing E-commerce store that exceeded our expectations. Communication was smooth and the results speak for themselves.",
+    "name": "Amanda R.",
+    "role": "Founder, Luxury Fashion Brand",
+    "company": "Luxury Fashion Brand"
+  },
+  {
+    "id": 2,
+    "quote": "Professional, fast and highly skilled. They understood our needs perfectly and built a store that converts!",
+    "name": "Sophia M.",
+    "role": "CEO, Beauty & Skincare",
+    "company": "Beauty & Skincare"
+  },
+  {
+    "id": 3,
+    "quote": "A reliable partner for our E-commerce projects. Highly recommended.",
+    "name": "Daniel K.",
+    "role": "Owner, Home Decor Store",
+    "company": "Home Decor Store"
+  }
+]
