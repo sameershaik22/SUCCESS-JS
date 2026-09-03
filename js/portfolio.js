@@ -36,11 +36,11 @@ function renderProjects(projects) {
   grid.innerHTML = projects.map(project => `
     <article class="portfolio-card reveal revealed" tabindex="0" aria-label="${project.name}">
       <div class="portfolio-card__image">
-        <img src="/assets/images/portfolio/${project.id}.svg" 
-             alt="${project.name} website screenshot"
+        <img src="/assets/images/portfolio/${project.id}.jpg" 
+             alt="${project.name} website mockup preview"
              loading="lazy"
-             onerror="this.src='data:image/svg+xml,${encodeURIComponent(generatePlaceholderSVG(project.name, project.category))}'">
-        ${project.isLive ? '<span class="badge badge--live">Live</span>' : ''}
+             onerror="this.onerror=null; this.src='/assets/images/portfolio/${project.id}.svg';">
+        ${project.isLive ? '<span class="badge badge--live" style="position:absolute; top:12px; left:12px; z-index:2; padding:6px 14px; font-size:0.8rem;">Live</span>' : ''}
       </div>
       <div class="portfolio-card__body">
         <h3 class="portfolio-card__name">${project.name}</h3>
