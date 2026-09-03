@@ -54,28 +54,36 @@ function renderProjects(projects) {
 /* ── Generate Placeholder SVG ── */
 function generatePlaceholderSVG(name, category) {
   const colors = {
-    'Restaurant': '#e74c3c',
-    'Bar & Grill': '#e67e22',
-    'Event Venue': '#9b59b6',
-    'Grocery Store': '#27ae60',
-    'Hotel': '#2980b9',
-    'Inn / Hospitality': '#1abc9c',
-    'Hospitality': '#16a085',
-    'Butcher Shop': '#c0392b',
-    'Food & Beverage': '#d35400',
-    'Tourism / Retail': '#2ecc71',
-    'Art & Shop': '#8e44ad',
-    'Smoke Shop': '#7f8c8d',
-    'Retail': '#3498db',
+    'Restaurant': '#4a1525',
+    'Bar & Grill': '#0a3a24',
+    'Event Venue': '#1c2541',
+    'Grocery Store': '#064e3b',
+    'Hotel': '#1e3a8a',
+    'Inn / Hospitality': '#3f2e1e',
+    'Hospitality': '#18181b',
+    'Butcher Shop': '#450a0a',
+    'Food & Beverage': '#2d1b14',
+    'Tourism / Retail': '#143b2b',
+    'Art & Shop': '#4c1d95',
+    'Smoke Shop': '#111827',
+    'Retail': '#1e3a8a',
   };
-  const bg = colors[category] || '#1a4fd4';
-  const initials = name.split(' ').map(w => w[0]).join('').substring(0, 2).toUpperCase();
+  const bg = colors[category] || '#0f172a';
   
-  return `<svg xmlns="http://www.w3.org/2000/svg" width="400" height="200" viewBox="0 0 400 200">
-    <rect fill="${bg}" width="400" height="200" rx="0"/>
-    <rect fill="rgba(255,255,255,0.1)" x="20" y="20" width="360" height="160" rx="8"/>
-    <text x="200" y="90" text-anchor="middle" fill="rgba(255,255,255,0.9)" font-family="Inter,system-ui,sans-serif" font-size="42" font-weight="700">${initials}</text>
-    <text x="200" y="130" text-anchor="middle" fill="rgba(255,255,255,0.6)" font-family="Inter,system-ui,sans-serif" font-size="14">${category}</text>
+  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 380" width="600" height="380">
+    <rect width="600" height="380" rx="12" fill="#0f172a"/>
+    <rect width="600" height="32" rx="12" fill="#1e293b"/>
+    <rect y="20" width="600" height="12" fill="#1e293b"/>
+    <circle cx="20" cy="16" r="5" fill="#ef4444"/>
+    <circle cx="36" cy="16" r="5" fill="#f59e0b"/>
+    <circle cx="52" cy="16" r="5" fill="#10b981"/>
+    <rect x="80" y="7" width="340" height="18" rx="9" fill="#0f172a" opacity="0.6"/>
+    <text x="95" y="20" font-family="sans-serif" font-size="11" fill="#94a3b8">https://${name.toLowerCase().replace(/[^a-z0-9]/g, '')}.com</text>
+    <g transform="translate(0, 32)">
+      <rect width="600" height="348" fill="${bg}"/>
+      <text x="300" y="150" font-family="sans-serif" font-size="26" font-weight="bold" fill="#ffffff" text-anchor="middle">${name}</text>
+      <text x="300" y="185" font-family="sans-serif" font-size="14" fill="rgba(255,255,255,0.8)" text-anchor="middle">${category} • Live Website</text>
+    </g>
   </svg>`;
 }
 

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 380" width="600" height="380">
+  <rect width="600" height="380" rx="12" fill="#0f172a"/>
+  <rect width="600" height="32" rx="12" fill="#1e293b"/>
+  <rect y="20" width="600" height="12" fill="#1e293b"/>
+  <circle cx="20" cy="16" r="5" fill="#ef4444"/>
+  <circle cx="36" cy="16" r="5" fill="#f59e0b"/>
+  <circle cx="52" cy="16" r="5" fill="#10b981"/>
+  <rect x="80" y="7" width="340" height="18" rx="9" fill="#0f172a" opacity="0.6"/>
+  <text x="95" y="20" font-family="sans-serif" font-size="11" fill="#94a3b8">https://hempirestatesmokeshop.com</text>
+
+  <g transform="translate(0, 32)">
+    <rect width="600" height="348" fill="#111827"/>
+    <rect width="600" height="48" fill="rgba(0,0,0,0.6)"/>
+    <text x="30" y="30" font-family="sans-serif" font-size="16" font-weight="900" fill="#22c55e" letter-spacing="1">HEMPIRE STATE</text>
+    <text x="370" y="29" font-family="sans-serif" font-size="11" fill="#9ca3af">Catalog</text>
+    <text x="430" y="29" font-family="sans-serif" font-size="11" fill="#9ca3af">Locations</text>
+    <rect x="500" y="12" width="80" height="24" rx="12" fill="#22c55e"/>
+    <text x="540" y="28" font-family="sans-serif" font-size="10" font-weight="bold" fill="#111827" text-anchor="middle">21+ SHOP</text>
+
+    <text x="50" y="105" font-family="sans-serif" font-size="11" font-weight="bold" fill="#4ade80" letter-spacing="2">PREMIUM SMOKE SHOP &amp; ACCESSORIES</text>
+    <text x="50" y="145" font-family="sans-serif" font-size="30" font-weight="900" fill="#ffffff">High-Quality Glass</text>
+    <text x="50" y="180" font-family="sans-serif" font-size="30" font-weight="900" fill="#4ade80">&amp; Lifestyle Goods</text>
+    <text x="50" y="212" font-family="sans-serif" font-size="12" fill="#9ca3af">Curated vaporizers, artisan glassware, and wellness products.</text>
+
+    <rect x="50" y="235" width="140" height="36" rx="18" fill="#22c55e"/>
+    <text x="120" y="258" font-family="sans-serif" font-size="12" font-weight="bold" fill="#111827" text-anchor="middle">Browse Catalog →</text>
+
+    <g transform="translate(330, 85)">
+      <rect width="220" height="230" rx="12" fill="rgba(255,255,255,0.05)" stroke="#22c55e"/>
+      <text x="110" y="65" font-family="sans-serif" font-size="32" text-anchor="middle">🌿</text>
+      <text x="110" y="130" font-family="sans-serif" font-size="14" font-weight="bold" fill="#fff" text-anchor="middle">Artisan Glass Rig</text>
+      <text x="110" y="152" font-family="sans-serif" font-size="12" fill="#4ade80" text-anchor="middle">Hand-Blown Premium</text>
+      <rect x="50" y="180" width="120" height="26" rx="6" fill="#22c55e"/>
+      <text x="110" y="197" font-family="sans-serif" font-size="10" font-weight="bold" fill="#111827" text-anchor="middle">View Product</text>
+    </g>
+  </g>
+</svg>

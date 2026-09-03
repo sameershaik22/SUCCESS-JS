@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 380" width="600" height="380">
+  <rect width="600" height="380" rx="12" fill="#0f172a"/>
+  <rect width="600" height="32" rx="12" fill="#1e293b"/>
+  <rect y="20" width="600" height="12" fill="#1e293b"/>
+  <circle cx="20" cy="16" r="5" fill="#ef4444"/>
+  <circle cx="36" cy="16" r="5" fill="#f59e0b"/>
+  <circle cx="52" cy="16" r="5" fill="#10b981"/>
+  <rect x="80" y="7" width="340" height="18" rx="9" fill="#0f172a" opacity="0.6"/>
+  <text x="95" y="20" font-family="sans-serif" font-size="11" fill="#94a3b8">https://stopandshopny.com</text>
+
+  <g transform="translate(0, 32)">
+    <rect width="600" height="348" fill="#064e3b"/>
+    <rect width="600" height="48" fill="rgba(0,0,0,0.3)"/>
+    <text x="30" y="30" font-family="sans-serif" font-size="18" font-weight="900" fill="#34d399">STOP &amp; SHOP NY</text>
+    <text x="380" y="29" font-family="sans-serif" font-size="11" fill="#ecfdf5">Products</text>
+    <text x="440" y="29" font-family="sans-serif" font-size="11" fill="#ecfdf5">Weekly Deals</text>
+    <rect x="510" y="12" width="70" height="24" rx="12" fill="#10b981"/>
+    <text x="545" y="28" font-family="sans-serif" font-size="10" font-weight="bold" fill="#fff" text-anchor="middle">CART (3)</text>
+
+    <text x="50" y="105" font-family="sans-serif" font-size="11" font-weight="bold" fill="#6ee7b7" letter-spacing="2">FRESH LOCAL GROCERY &amp; DELI</text>
+    <text x="50" y="145" font-family="sans-serif" font-size="30" font-weight="900" fill="#ffffff">Fresh Organic Produce</text>
+    <text x="50" y="180" font-family="sans-serif" font-size="30" font-weight="900" fill="#6ee7b7">Delivered To Your Door</text>
+    <text x="50" y="212" font-family="sans-serif" font-size="12" fill="#a7f3d0">Farm fresh fruits, artisanal bread, dairy, and local deli goods.</text>
+
+    <rect x="50" y="235" width="130" height="36" rx="18" fill="#10b981"/>
+    <text x="115" y="258" font-family="sans-serif" font-size="12" font-weight="bold" fill="#fff" text-anchor="middle">Shop Produce →</text>
+
+    <g transform="translate(330, 85)">
+      <rect width="220" height="230" rx="12" fill="rgba(255,255,255,0.08)" stroke="#34d399"/>
+      <circle cx="110" cy="70" r="40" fill="#10b981" opacity="0.3"/>
+      <text x="110" y="75" font-family="sans-serif" font-size="32" text-anchor="middle">🍎</text>
+      <text x="110" y="140" font-family="sans-serif" font-size="14" font-weight="bold" fill="#fff" text-anchor="middle">Local Honey Crisp</text>
+      <text x="110" y="160" font-family="sans-serif" font-size="12" fill="#6ee7b7" text-anchor="middle">$2.99 / lb</text>
+      <rect x="50" y="180" width="120" height="28" rx="14" fill="#34d399"/>
+      <text x="110" y="198" font-family="sans-serif" font-size="11" font-weight="bold" fill="#064e3b" text-anchor="middle">+ Add to Basket</text>
+    </g>
+  </g>
+</svg>
